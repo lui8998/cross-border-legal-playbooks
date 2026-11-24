@@ -1,0 +1,31 @@
+Orbid
+Liste de préparation à la revue de contrats transfrontaliers
+
+Rassemblez les faits et les documents nécessaires pour définir le périmètre de la revue. Notez les incertitudes sous forme de questions à examiner.
+
+1. Parties et marchés
+Indiquez la dénomination légale, le lieu de constitution et le rôle de chaque partie, ainsi que les marchés concernés.
+[ ] ______________________________
+
+2. Objectif commercial
+Décrivez l’opération envisagée, son avancement et les décisions à prendre.
+[ ] ______________________________
+
+3. Documents et versions
+Rassemblez le dernier projet, les annexes, les accords existants et les modifications proposées. Identifiez la version à examiner.
+[ ] ______________________________
+
+4. Conditions commerciales
+Résumez les prix, paiements, livraisons, territoires et exclusivités pertinents. Signalez les points restant à négocier.
+[ ] ______________________________
+
+5. Langues et calendrier
+Précisez la langue de travail, les besoins de traduction et la date souhaitée. Le délai de livraison doit être confirmé.
+[ ] ______________________________
+
+6. Revue et accord
+Listez les documents et les livrables attendus. Confirmez le périmètre, les honoraires et la personne habilitée à approuver avant le début du travail.
+[ ] ______________________________
+
+https://orbid.dev/fr/how-it-works#preparation
+2026-11-12

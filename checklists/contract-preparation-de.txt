@@ -1,0 +1,31 @@
+Orbid
+Checkliste für die Prüfung grenzüberschreitender Verträge
+
+Stellen Sie mit dieser Checkliste die Fakten und Unterlagen für einen klar abgegrenzten Prüfauftrag zusammen. Halten Sie Unklarheiten als offene Fragen fest.
+
+1. Parteien und Märkte
+Notieren Sie die rechtlichen Namen, den Gründungsort und die Rolle jeder Partei sowie die betroffenen Märkte.
+[ ] ______________________________
+
+2. Geschäftsziel
+Beschreiben Sie das Vorhaben, seinen aktuellen Stand und die anstehenden Entscheidungen.
+[ ] ______________________________
+
+3. Dokumente und Versionen
+Sammeln Sie den aktuellen Entwurf, Anlagen, bestehende Verträge und Änderungsvorschläge. Kennzeichnen Sie die zu prüfende Version.
+[ ] ______________________________
+
+4. Geschäftliche Bedingungen
+Fassen Sie gegebenenfalls Preis, Zahlung, Lieferung, Vertragsgebiet und Exklusivität zusammen. Markieren Sie offene Punkte.
+[ ] ______________________________
+
+5. Sprachen und Zeitplan
+Nennen Sie die Arbeitssprache, den Übersetzungsbedarf und Ihren Wunschtermin. Der Liefertermin muss bestätigt werden.
+[ ] ______________________________
+
+6. Prüfung und Freigabe
+Listen Sie die benötigten Dokumente und Ergebnisse auf. Bestätigen Sie Umfang, Honorar und Freigabeverantwortliche vor Arbeitsbeginn.
+[ ] ______________________________
+
+https://orbid.dev/de/how-it-works#preparation
+2026-11-12

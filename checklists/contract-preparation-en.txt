@@ -1,0 +1,31 @@
+Orbid
+Cross-border contract preparation checklist
+
+Use this checklist to assemble the business facts and documents for a scoped review. Record unknowns as questions for review.
+
+1. Parties and markets
+Record each party’s legal name, place of incorporation, role in the deal and the markets involved.
+[ ] ______________________________
+
+2. Business objective
+Describe the proposed transaction, its current stage and the decisions you need to make.
+[ ] ______________________________
+
+3. Documents and versions
+Gather the latest draft, schedules, previous agreements and proposed changes. Identify the version to review.
+[ ] ______________________________
+
+4. Commercial terms
+Summarize price, payment, delivery, territory and exclusivity where relevant. Mark the terms that remain open.
+[ ] ______________________________
+
+5. Languages and timing
+State the working language, any translation requirements and your target date. Delivery timing must be confirmed.
+[ ] ______________________________
+
+6. Review and approval
+List the documents and outputs you need. Confirm scope, fee and the person authorized to approve before work starts.
+[ ] ______________________________
+
+https://orbid.dev/how-it-works#preparation
+2026-11-12

@@ -1,0 +1,54 @@
+name: Daily Search Engine & WebSub Discovery Ping
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch live orbid.dev sitemap and push to IndexNow & WebSub hubs
+        run: |
+          node -e '
+          const key = "e63fd420a8136e77c5f3727c35dd01ea";
+          const host = "orbid.dev";
+          (async () => {
+            const sm = await fetch(`https://${host}/sitemap.xml`).then(r => r.text());
+            const urls = [...new Set([...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim()))];
+            console.log(`Fetched ${urls.length} URLs from sitemap.xml`);
+            for (const ep of [
+              "https://api.indexnow.org/indexnow",
+              "https://www.bing.com/indexnow",
+              "https://yandex.com/indexnow",
+              "https://searchadvisor.naver.com/indexnow",
+              "https://indexnow.yep.com/indexnow",
+            ]) {
+              const r = await fetch(ep, {
+                method: "POST",
+                headers: { "Content-Type": "application/json; charset=utf-8" },
+                body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList: urls }),
+              });
+              console.log(`IndexNow ${ep} -> HTTP ${r.status}`);
+            }
+            for (const hub of ["https://pubsubhubbub.appspot.com/", "https://pubsubhubbub.superfeedr.com/"]) {
+              for (const feed of [
+                `https://${host}/blog/rss.xml`,
+                `https://${host}/feed.xml`,
+                `https://${host}/en/blog/rss.xml`,
+                `https://${host}/zh/blog/rss.xml`,
+                `https://${host}/zh-HK/blog/rss.xml`,
+                `https://${host}/de/blog/rss.xml`,
+                `https://${host}/fr/blog/rss.xml`,
+              ]) {
+                const r = await fetch(hub, {
+                  method: "POST",
+                  headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                  body: new URLSearchParams({ "hub.mode": "publish", "hub.url": feed }).toString(),
+                });
+                console.log(`WebSub ${hub} (${feed}) -> HTTP ${r.status}`);
+              }
+            }
+          })();
+          '
