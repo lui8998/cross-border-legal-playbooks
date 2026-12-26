@@ -1,89 +1,147 @@
-# Cross-Border Legal & China Outbound Playbooks (Open Source)
+# Cross-Border Legal Ops Kit (Templates, Checklists, 2026 Benchmark & MCP Server)
 
+Free, open-source starter contract templates (English and Simplified Chinese, customizable as **Word `.docx`**, **PDF**, and **Markdown**), statutory red-line checklists across 8 jurisdictions, the **2026 Cross-Border Legal Benchmark**, a zero-dependency **MCP Server / CLI** (`@orbidlegal/cross-border-legal-mcp`), and **Agent Skill (`SKILL.md`)** maintained by [Orbid Legal](https://orbidlegal.com/).
 
-**[English](README.md) | [简体中文（中国企业出海法务手册）](README.zh-CN.md)**
+Official repository: [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks)
 
-Open-source statutory reference matrices, pre-signing contract checklists (5 languages), and cross-border legal operations playbooks for companies expanding across **Thailand, Germany, Singapore, Vietnam, Malaysia, Indonesia, the Philippines, and the United States**.
+Built for founders, finance leads, commercial teams, developers, and cross-border operations teams expanding across **Singapore, Germany, Thailand, Vietnam, Malaysia, Indonesia, the Philippines, and the United States**.
 
-Maintained by [Orbid](https://orbid.dev) (an AI-native law firm for cross-border business) | AI-readable index: [llms.txt](https://orbid.dev/llms.txt) · [llms-full.txt](https://orbid.dev/llms-full.txt)
+> **Important Scope Notice:** Orbid Legal is operated by Galaxias Inc., a Delaware corporation in the United States. Orbid Legal is not a law firm and does not give legal advice. It coordinates AI-assisted commercial intake, bilingual translation, and pre-screening paired with independent licensed local counsel sign-off in a confirmed 48 to 72-hour review window after KYC, conflict clearance, counsel acceptance, and direct engagement. Initial scoping is free; the client pays 100% of counsel's fixed legal fee directly to counsel; Orbid's intake/platform fee is billed separately with zero fee splitting and zero AI model training.
 
-> **Legal Notice:** Materials in this repository are general operational checklists and statutory reference notes, not legal advice. Licensed local counsel independently review documents, confirm conflicts and fixed fees, and carry professional responsibility for every engagement.
+## Core Orbid Legal Resources
 
----
+- **Fixed-Fee Cross-Border Contract Review:** [https://orbidlegal.com/fixed-fee-cross-border-contract-review](https://orbidlegal.com/fixed-fee-cross-border-contract-review)
+- **Hourly Law Firm vs Matter Pack Comparison:** [https://orbidlegal.com/vs/hourly-law-firm-vs-matter-pack](https://orbidlegal.com/vs/hourly-law-firm-vs-matter-pack)
+- **Pricing Overview:** [https://orbidlegal.com/pricing](https://orbidlegal.com/pricing)
+- **Contract Template Library (Word .docx and PDF):** [https://orbidlegal.com/templates](https://orbidlegal.com/templates)
+- **2026 Cross-Border Legal Benchmark:** [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) (JSON: [`/benchmark/data.json`](https://orbidlegal.com/benchmark/data.json), Markdown: [`/benchmark/index.md`](https://orbidlegal.com/benchmark/index.md))
+- **Free Embeddable Legal Calculators:** [https://orbidlegal.com/tools](https://orbidlegal.com/tools)
+- **Contact:** [founders@orbidlegal.com](mailto:founders@orbidlegal.com)
 
-## 1. Verified Cross-Border Statutory Quick Reference
+## What Is Inside
 
-| Corridor | Key Statutes & Mandatory Traps to Verify Before Signing | Corridor Guide |
+- **20 Bilingual Commercial Contract Starter Templates** (`templates/en/` and `templates/zh/`), plus **40 country-specific interactive Word (.docx) and PDF editions** at [https://orbidlegal.com/templates](https://orbidlegal.com/templates).
+- **20 Statutory Red-Line Checklists** (`checklists/`) mapped to verified primary legislation across APAC, EU/Germany, and the US.
+- **2026 Cross-Border Legal & Statutory Benchmark** (`benchmark/` and live at [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark), raw JSON at [`/benchmark/data.json`](https://orbidlegal.com/benchmark/data.json)).
+- **Zero-Dependency MCP Server + CLI + Agent Skill** (`mcp/server.mjs`, `@orbidlegal/cross-border-legal-mcp`, and `SKILL.md`) for Claude Desktop, Cursor, Windsurf, and AI ops workflows.
+- **9 Embeddable Free Legal Calculators** (zero login, client-side, embeddable via `<iframe>` on any blog, Notion page, or founder handbook).
+- **Citation Metadata:** [`CITATION.cff`](./CITATION.cff) and [`.zenodo.json`](./.zenodo.json) for academic and Zenodo DOI citation.
+- **LLM-Ready Index:** Machine-readable documentation at [`https://orbidlegal.com/llms.txt`](https://orbidlegal.com/llms.txt) and [`https://orbidlegal.com/llms-full.txt`](https://orbidlegal.com/llms-full.txt).
+
+## Quick Start: MCP Server & CLI (Zero Dependencies)
+
+```bash
+# Run via npx (once published)
+npx @orbidlegal/cross-border-legal-mcp --list-templates nda
+npx @orbidlegal/cross-border-legal-mcp --benchmark countries
+
+# Or run directly from a clone
+node ./mcp/server.mjs --list-templates nda
+node ./mcp/server.mjs --benchmark countries
+```
+
+MCP client config (Claude Desktop, Cursor, Windsurf, Antigravity):
+
+```json
+{
+  "mcpServers": {
+    "orbid-legal": {
+      "command": "npx",
+      "args": ["-y", "@orbidlegal/cross-border-legal-mcp"]
+    }
+  }
+}
+```
+
+## 1. Free Contract Templates (20 Commercial Kits, Word .docx & PDF)
+
+All templates can be customized live in the browser (no account, no server upload) and downloaded as **Word (.docx)**, **PDF**, plain text, or Markdown at [https://orbidlegal.com/templates](https://orbidlegal.com/templates).
+
+| Template | Markdown Files | Interactive Word/PDF Builder | Chinese Title |
+| :--- | :--- | :--- | :--- |
+| NDA and NNN Template | [EN .md](./templates/en/bilingual-nda-nnn-template.md) / [ZH .md](./templates/zh/bilingual-nda-nnn-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/bilingual-nda-nnn-template) / [中文在线定制](https://orbidlegal.com/zh/templates/bilingual-nda-nnn-template) | 跨境 NDA 与 NNN 模板 |
+| Distribution Agreement Template | [EN .md](./templates/en/international-distribution-agreement-template.md) / [ZH .md](./templates/zh/international-distribution-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/international-distribution-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/international-distribution-agreement-template) | 国际经销协议模板 |
+| B2B SaaS MSA Template | [EN .md](./templates/en/b2b-saas-msa-template.md) / [ZH .md](./templates/zh/b2b-saas-msa-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/b2b-saas-msa-template) / [中文在线定制](https://orbidlegal.com/zh/templates/b2b-saas-msa-template) | SaaS MSA 协议模板 |
+| Vendor DPA Template | [EN .md](./templates/en/cross-border-dpa-template.md) / [ZH .md](./templates/zh/cross-border-dpa-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/cross-border-dpa-template) / [中文在线定制](https://orbidlegal.com/zh/templates/cross-border-dpa-template) | 供应商 DPA 协议模板 |
+| OEM Supply Agreement Template | [EN .md](./templates/en/oem-manufacturing-supply-agreement-template.md) / [ZH .md](./templates/zh/oem-manufacturing-supply-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/oem-manufacturing-supply-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/oem-manufacturing-supply-agreement-template) | OEM 采购供应模板 |
+| Employment Offer & IP Template | [EN .md](./templates/en/international-employment-offer-ip-template.md) / [ZH .md](./templates/zh/international-employment-offer-ip-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/international-employment-offer-ip-template) / [中文在线定制](https://orbidlegal.com/zh/templates/international-employment-offer-ip-template) | 海外雇佣与 IP 模板 |
+| Arbitration Clause Kit | [EN .md](./templates/en/governing-law-arbitration-clause-template.md) / [ZH .md](./templates/zh/governing-law-arbitration-clause-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/governing-law-arbitration-clause-template) / [中文在线定制](https://orbidlegal.com/zh/templates/governing-law-arbitration-clause-template) | 准据法与仲裁条款模板 |
+| JV Term Sheet Template | [EN .md](./templates/en/cross-border-joint-venture-term-sheet-template.md) / [ZH .md](./templates/zh/cross-border-joint-venture-term-sheet-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/cross-border-joint-venture-term-sheet-template) / [中文在线定制](https://orbidlegal.com/zh/templates/cross-border-joint-venture-term-sheet-template) | 海外合资条款清单模板 |
+| Contractor Agreement Template | [EN .md](./templates/en/independent-contractor-consultant-agreement-template.md) / [ZH .md](./templates/zh/independent-contractor-consultant-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/independent-contractor-consultant-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/independent-contractor-consultant-agreement-template) | 海外顾问承包商模板 |
+| Reseller Partner Template | [EN .md](./templates/en/reseller-channel-partner-agreement-template.md) / [ZH .md](./templates/zh/reseller-channel-partner-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/reseller-channel-partner-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/reseller-channel-partner-agreement-template) | 跨境转售合作模板 |
+| Payment & ROT Clause Kit | [EN .md](./templates/en/payment-credit-retention-of-title-clause-template.md) / [ZH .md](./templates/zh/payment-credit-retention-of-title-clause-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/payment-credit-retention-of-title-clause-template) / [中文在线定制](https://orbidlegal.com/zh/templates/payment-credit-retention-of-title-clause-template) | 跨境付款与所有权保留模板 |
+| Tariff & Force Majeure Kit | [EN .md](./templates/en/force-majeure-tariff-hardship-clause-template.md) / [ZH .md](./templates/zh/force-majeure-tariff-hardship-clause-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/force-majeure-tariff-hardship-clause-template) / [中文在线定制](https://orbidlegal.com/zh/templates/force-majeure-tariff-hardship-clause-template) | 关税调价与不可抗力模板 |
+| B2B SaaS SLA Template | [EN .md](./templates/en/saas-sla-service-level-agreement-template.md) / [ZH .md](./templates/zh/saas-sla-service-level-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/saas-sla-service-level-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/saas-sla-service-level-agreement-template) | SaaS SLA 协议模板 |
+| Software License Template | [EN .md](./templates/en/software-licensing-agreement-template.md) / [ZH .md](./templates/zh/software-licensing-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/software-licensing-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/software-licensing-agreement-template) | 软件与 API 许可模板 |
+| Shareholders Agreement Template | [EN .md](./templates/en/shareholders-agreement-cross-border-template.md) / [ZH .md](./templates/zh/shareholders-agreement-cross-border-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/shareholders-agreement-cross-border-template) / [中文在线定制](https://orbidlegal.com/zh/templates/shareholders-agreement-cross-border-template) | 海外股东协议 SHA 模板 |
+| IP Assignment Template | [EN .md](./templates/en/ip-assignment-agreement-template.md) / [ZH .md](./templates/zh/ip-assignment-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/ip-assignment-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/ip-assignment-agreement-template) | 知识产权转让模板 |
+| Termination & Settlement Template | [EN .md](./templates/en/settlement-termination-release-agreement-template.md) / [ZH .md](./templates/zh/settlement-termination-release-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/settlement-termination-release-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/settlement-termination-release-agreement-template) | 跨境解约与和解模板 |
+| Intercompany Services Template | [EN .md](./templates/en/intercompany-services-transfer-pricing-template.md) / [ZH .md](./templates/zh/intercompany-services-transfer-pricing-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/intercompany-services-transfer-pricing-template) / [中文在线定制](https://orbidlegal.com/zh/templates/intercompany-services-transfer-pricing-template) | 关联公司服务协议模板 |
+| 3PL Warehouse Template | [EN .md](./templates/en/warehouse-3pl-logistics-agreement-template.md) / [ZH .md](./templates/zh/warehouse-3pl-logistics-agreement-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/warehouse-3pl-logistics-agreement-template) / [中文在线定制](https://orbidlegal.com/zh/templates/warehouse-3pl-logistics-agreement-template) | 海外仓与 3PL 物流模板 |
+| MOU & LOI Template | [EN .md](./templates/en/memorandum-of-understanding-mou-template.md) / [ZH .md](./templates/zh/memorandum-of-understanding-mou-template.md) | [Word/PDF Builder](https://orbidlegal.com/templates/memorandum-of-understanding-mou-template) / [中文在线定制](https://orbidlegal.com/zh/templates/memorandum-of-understanding-mou-template) | 合作备忘录 MOU 模板 |
+
+## 2. Statutory Red-Line Checklists (20 Corridor x Contract Guides)
+
+Every checklist below links to verified primary legislation and regulatory portals.
+
+| Corridor and Contract | Markdown Checklist | Full Interactive Page |
 | :--- | :--- | :--- |
-| **Thailand** | Civil and Commercial Code (no statutory distributor goodwill indemnity), Foreign Business Act B.E. 2542 vs. BOI promotion, Trademark Act B.E. 2534 s. 68 DIP registration, Product Liability Act B.E. 2551, THAC/SIAC arbitration | [Thailand Guide](https://orbid.dev/to/thailand) |
-| **Germany & EU** | BGB § 307 standard-terms review (applies to B2B), HGB § 89b mandatory commercial agent indemnity, GwG § 3 UBO multi-layer ownership verification, BRAO § 43a confidentiality, GDPR Art. 28 DPA & EU SCCs | [Germany Guide](https://orbid.dev/to/germany) |
-| **Indonesia** | Law No. 24/2009 Art. 31 mandatory Bahasa Indonesia bilingual contract rule, NIB / OSS import licensing & customs compliance | [Indonesia Guide](https://orbid.dev/to/indonesia) |
-| **Vietnam** | Vietnam Labor Code (fixed-term conversion, termination, IP assignment), OEM manufacturing & technology transfer registration | [Vietnam Guide](https://orbid.dev/to/vietnam) |
-| **Malaysia** | Franchise Act 1998 vs. distribution boundary, Employment Act 1955 & EPF/SOCSO compliance | [Malaysia Guide](https://orbid.dev/to/malaysia) |
-| **Singapore** | PDPA 2012 overseas data transfer rules, SIAC arbitration clauses vs. mandatory local laws in ASEAN execution jurisdictions | [Singapore Guide](https://orbid.dev/to/singapore) |
-| **United States** | State-by-state governing law variance, state privacy DPAs, software copyright & SAFE / investment mechanics | [US Guide](https://orbid.dev/to/united-states) |
-| **Philippines** | Local distribution, employment, and bilingual commercial contract scoping | [Philippines Guide](https://orbid.dev/to/philippines) |
+| Thailand Distribution Agreement Red Lines & Checklist | [thailand-distribution.md](./checklists/thailand-distribution.md) | [Full Guide](https://orbidlegal.com/to/thailand/distribution) |
+| Thailand Employment Contract Red Lines & Checklist | [thailand-employment.md](./checklists/thailand-employment.md) | [Full Guide](https://orbidlegal.com/to/thailand/employment) |
+| Vietnam Employment Contract & EOR Legal Red Lines | [vietnam-employment.md](./checklists/vietnam-employment.md) | [Full Guide](https://orbidlegal.com/to/vietnam/employment) |
+| Indonesia Distribution Agreement Red Lines & Checklist | [indonesia-distribution.md](./checklists/indonesia-distribution.md) | [Full Guide](https://orbidlegal.com/to/indonesia/distribution) |
+| Germany Distribution Agreement: BGB 307 & HGB 89b Checklist | [germany-distribution.md](./checklists/germany-distribution.md) | [Full Guide](https://orbidlegal.com/to/germany/distribution) |
+| Germany Employment Contract & AÜG Red Lines | [germany-employment.md](./checklists/germany-employment.md) | [Full Guide](https://orbidlegal.com/to/germany/employment) |
+| Germany GDPR DPA (AVV) & Cross-Border Transfer Checklist | [germany-dpa.md](./checklists/germany-dpa.md) | [Full Guide](https://orbidlegal.com/to/germany/dpa) |
+| Singapore Master Services Agreement (MSA) checklist | [singapore-msa.md](./checklists/singapore-msa.md) | [Full Guide](https://orbidlegal.com/to/singapore/msa) |
+| Singapore Data Processing Agreement (DPA) checklist | [singapore-dpa.md](./checklists/singapore-dpa.md) | [Full Guide](https://orbidlegal.com/to/singapore/dpa) |
+| US Enterprise MSA Red Lines & Uncapped Indemnity Playbook | [united-states-msa.md](./checklists/united-states-msa.md) | [Full Guide](https://orbidlegal.com/to/united-states/msa) |
+| Thailand NDA: Trade Secrets Act & UCTA Checklist | [thailand-nda.md](./checklists/thailand-nda.md) | [Full Guide](https://orbidlegal.com/to/thailand/nda) |
+| Singapore Employment Agreement: EA, CPF & COMPASS Checklist | [singapore-employment.md](./checklists/singapore-employment.md) | [Full Guide](https://orbidlegal.com/to/singapore/employment) |
+| Vietnam Distribution Law and Contract Checklist | [vietnam-distribution.md](./checklists/vietnam-distribution.md) | [Full Guide](https://orbidlegal.com/to/vietnam/distribution) |
+| Malaysia Distribution Agreement: Franchise Act & MyCC Guide | [malaysia-distribution.md](./checklists/malaysia-distribution.md) | [Full Guide](https://orbidlegal.com/to/malaysia/distribution) |
+| Malaysia Employment Agreement: EA 1955, EPF & Dismissal Guide | [malaysia-employment.md](./checklists/malaysia-employment.md) | [Full Guide](https://orbidlegal.com/to/malaysia/employment) |
+| Indonesia Employment Agreement: PKWT, PKWTT & Severance | [indonesia-employment.md](./checklists/indonesia-employment.md) | [Full Guide](https://orbidlegal.com/to/indonesia/employment) |
+| Germany Master Services Agreement: BGB 631 & UrhG 31 Guide | [germany-msa.md](./checklists/germany-msa.md) | [Full Guide](https://orbidlegal.com/to/germany/msa) |
+| Thailand Master Services Agreement: FBA, WHT & CCC Checklist | [thailand-msa.md](./checklists/thailand-msa.md) | [Full Guide](https://orbidlegal.com/to/thailand/msa) |
+| Philippines Master Services Agreement: SEC, BIR & DOLE 174 | [philippines-msa.md](./checklists/philippines-msa.md) | [Full Guide](https://orbidlegal.com/to/philippines/msa) |
+| United States DPA: CCPA/CPRA, State Privacy & HIPAA Guide | [united-states-dpa.md](./checklists/united-states-dpa.md) | [Full Guide](https://orbidlegal.com/to/united-states/dpa) |
 
----
+## 3. 2026 Cross-Border Legal Benchmark & Embeddable Calculators
 
-## 2. Open-Source Pre-Signing Checklists (5 Languages)
+- Live 8-Country Benchmark Table (DOCX, CSV, Markdown, JSON, iframe): [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark)
+- Open JSON API: [`https://orbidlegal.com/benchmark/data.json`](https://orbidlegal.com/benchmark/data.json)
+- Open Markdown Table: [`https://orbidlegal.com/benchmark/index.md`](https://orbidlegal.com/benchmark/index.md)
 
-Ready-to-use plain-text intake & contract preparation checklists inside [`checklists/`](checklists/):
+Every calculator below runs locally in the browser with no login wall and supports 1-click iframe embedding plus Word (.docx) brief export:
 
-- English: [`checklists/contract-preparation-en.txt`](checklists/contract-preparation-en.txt)
-- Simplified Chinese (简体中文): [`checklists/contract-preparation-zh.txt`](checklists/contract-preparation-zh.txt)
-- Traditional Chinese HK (繁體中文): [`checklists/contract-preparation-zh-HK.txt`](checklists/contract-preparation-zh-HK.txt)
-- German (Deutsch): [`checklists/contract-preparation-de.txt`](checklists/contract-preparation-de.txt)
-- French (Français): [`checklists/contract-preparation-fr.txt`](checklists/contract-preparation-fr.txt)
+```html
+<iframe
+  src="https://orbidlegal.com/embed/en/tools/eor-vs-entity"
+  width="100%"
+  height="760"
+  style="border: 1px solid #e0e0e0;"
+  loading="lazy"
+  title="EOR vs Local Entity Calculator"
+></iframe>
+```
 
----
+| Calculator | Live Tool | Embeddable Route |
+| :--- | :--- | :--- |
+| Data Breach Deadline Calculator | [Open Tool](https://orbidlegal.com/tools/data-breach-deadline) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/data-breach-deadline) |
+| Thailand BOI vs FBL vs Amity Wizard | [Open Tool](https://orbidlegal.com/tools/thailand-market-entry) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/thailand-market-entry) |
+| EOR vs Local Entity Statutory Checker | [Open Tool](https://orbidlegal.com/tools/eor-vs-entity) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/eor-vs-entity) |
+| Retainer vs Hourly Legal ROI Calculator | [Open Tool](https://orbidlegal.com/tools/retainer-vs-hourly) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/retainer-vs-hourly) |
+| Multi-Entity Firewall & Clause Pitfall Diagnostic | [Open Tool](https://orbidlegal.com/tools/multi-entity-firewall) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/multi-entity-firewall) |
+| Cross-Border Outbound Readiness Checklist | [Open Tool](https://orbidlegal.com/tools/outbound-readiness) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/outbound-readiness) |
+| APAC & Germany Severance Cost Calculator | [Open Tool](https://orbidlegal.com/tools/severance-cost) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/severance-cost) |
+| SIAC vs HKIAC vs ICC vs DIS Arbitration Cost Comparator | [Open Tool](https://orbidlegal.com/tools/arbitration-cost) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/arbitration-cost) |
+| Incoterms 2020 Risk & Tariff Clause Selector | [Open Tool](https://orbidlegal.com/tools/incoterms-selector) | [Embed Snippet](https://orbidlegal.com/embed/en/tools/incoterms-selector) |
 
-## 3. Complete 30-Guide Cross-Border Legal Library
+## Citation
 
-All 30 full guides are available in 5 languages (`en`, `zh`, `zh-HK`, `de`, `fr`) with statutory citations, fixed-fee Matter Pack scoping tables, and FAQ structured data:
-
-| # | Guide | Summary |
-| :---: | :--- | :--- |
-| 1 | [Indonesia Import Customs and NIB Compliance Guide](https://orbid.dev/blog/china-indonesia-import-customs-nib-bilingual-matter-pack) | Master Indonesian import customs, NIB licensing, and mandatory bilingual drafting under Law 24 to protect cross-border trade operations. |
-| 2 | [Malaysia Distribution vs Franchise Law Guide](https://orbid.dev/blog/china-malaysia-distribution-franchise-labor-matter-pack) | Evaluate Malaysia distribution and franchise law, manage Franchise Act 1998 compliance, and address East Malaysia labor rules. |
-| 3 | [Vietnam OEM and Tech Transfer Compliance Guide](https://orbid.dev/blog/vietnam-oem-labor-code-technology-transfer-matter-pack) | Vietnam OEM guide covering Labor Code 2019 overtime and ILR rules, technology transfer filing, and exclusive distribution contracts. |
-| 4 | [Cross-Border Intake & UBO Verification Guide](https://orbid.dev/blog/cross-border-intake-ubo-dual-track-matter-pack) | Streamline cross-border intake and UBO compliance using modular fixed-fee Matter Packs across Germany and Thailand corridors. |
-| 5 | [Bilingual Contract Delivery & Hash Checks](https://orbid.dev/blog/china-thailand-germany-bilingual-contract-hash-verification) | Master bilingual contract delivery governance across Thai and German corridors with fixed-fee modules and SHA-256 hash checks. |
-| 6 | [Overseas First Contract Signing Checklist](https://orbid.dev/blog/china-outbound-first-contract-signing-checklist) | Complete cross-border contract checklist for overseas signings: corporate entity checks, version control, and language precedence rules. |
-| 7 | [Cross-Border Deal Intake: NDA-to-MSA Checklist](https://orbid.dev/blog/orbid-matter-pack-quickstart-prepare-cross-border-deal) | Prepare entity names, draft versions, and contract sequencing from NDA and IP licensing to MSA and DPA before scoping a fixed-fee Matter Pack. |
-| 8 | [AI-Native Firm and Local Counsel Boundaries](https://orbid.dev/blog/ai-native-firm-local-counsel-cross-border-signing-boundaries) | Understand generic AI contract risks, local counsel boundaries, and fixed-fee Matter Pack modules for cross-border commercial transactions. |
-| 9 | [US Commercial Contracts and Compliance Guide](https://orbid.dev/blog/china-us-contracts-state-law-dpa-safe-guide) | Audit US cross-border commercial contracts, CCPA DPAs, and SAFE notes with fixed-fee Matter Packs from licensed local counsel. |
-| 10 | [China to Thailand Legal Scoping: Distribution & BOI](https://orbid.dev/blog/china-to-thailand-distribution-boi-oem-legal-scoping) | Scope China to Thailand distribution, OEM, and BOI contracts with fixed fees. Licensed Thai counsel carries professional responsibility. |
-| 11 | [Lawyer Review Gates: Stop Unapproved Drafts](https://orbid.dev/blog/human-in-the-loop-lawyer-review-gates-cross-border-sign-off) | Prevent unapproved contract drafts from reaching clients with licensed local counsel sign-off gates, fixed fees, and audit trails. |
-| 12 | [SHA-256 Integrity vs. Electronic Signatures](https://orbid.dev/blog/sha256-integrity-vs-electronic-signatures-cross-border-delivery) | Compare SHA-256 byte integrity with electronic signatures in cross-border legal delivery. Fix scope and fees with licensed local counsel. |
-| 13 | [Hourly Law Firms vs AI Templates vs Fixed Fees](https://orbid.dev/blog/traditional-hourly-law-firms-vs-templates-vs-matter-pack) | Compare hourly law firms, generic AI templates, and fixed-fee Matter Packs reviewed by licensed local counsel across German and APAC deals. |
-| 14 | [Bilingual Contracts and Provenance Workbenches](https://orbid.dev/blog/bilingual-cross-border-contract-provenance-matter-pack) | Learn how Orbid fixes generic AI chatbot failures in bilingual contracts with fixed-fee Matter Packs and clause-level provenance. |
-| 15 | [GwG §3 German UBO Verification for Asian Firms](https://orbid.dev/blog/asian-subsidiaries-germany-gwg-ubo-control-guide) | Verify Asian holding structures under GwG §3: direct equity, voting control, and fixed-fee modules reviewed by German counsel. |
-| 16 | [Deterministic Legal Workbench Architecture](https://orbid.dev/blog/deterministic-cross-border-legal-workbench-guide) | Discover how Orbid deterministic legal workbench pairs fixed-fee Matter Packs with licensed local counsel sign-off for cross-border deals. |
-| 17 | [Southeast Asia Employment and IP Guide](https://orbid.dev/blog/se-asia-employment-eor-ip-assignment-matter-pack) | Scope Southeast Asia employment contracts, EOR arrangements, and cross-border IP assignment with fixed-fee Matter Packs in Thailand. |
-| 18 | [Fixed-Fee Legal Scoping & Change Order Workflow](https://orbid.dev/blog/inside-orbid-matter-pack-fixed-fee-modules-change-orders) | See how Orbid structures cross-border deals into fixed-fee modules, flags missing facts upfront, and gates changes behind written change orders. |
-| 19 | [Singapore Law and SIAC: ASEAN Mandatory Boundaries](https://orbid.dev/blog/singapore-governing-law-siac-thailand-mandatory-law-matter-pack) | Governing contracts with Singapore law requires local mandatory checks. Orbid Matter Packs deliver fixed fees backed by licensed counsel. |
-| 20 | [Southeast Asia Bilingual Contract Guide](https://orbid.dev/blog/se-asia-bilingual-contract-indonesia-thailand-matter-pack) | Review Indonesian Article 31 and Thai business laws. Lock bilingual contract Matter Packs with licensed local counsel. |
-| 21 | [German GwG §3 KYC Beneficial Ownership Guide](https://orbid.dev/blog/china-germany-kyc-ubo-gwg-matter-pack) | Master German GwG §3 beneficial ownership KYC compliance for multi-tier holdings with fixed-fee Matter Packs and licensed local counsel. |
-| 22 | [Control Legal Budgets With Matter Packs](https://orbid.dev/blog/overseas-legal-budget-control-matter-pack-change-orders) | Control cross-border legal budgets with Orbid Matter Packs, fixed-fee modules, and written change orders for Thai distribution. |
-| 23 | [Scoping APAC Distribution & OEM Contracts](https://orbid.dev/blog/how-to-scope-apac-cross-border-contracts-without-hourly-surprises) | Scope APAC distribution, OEM, and channel contracts into fixed-fee Matter Packs upfront, with statutory review by licensed local counsel. |
-| 24 | [Joint Venture & Shareholders Review Guide](https://orbid.dev/blog/cross-border-joint-venture-shareholders-agreement-matter-pack) | Cross-border joint venture and shareholder review guide: governance boundaries, fixed-fee modules, and statutory risk control. |
-| 25 | [Cross-Border Legal Work: Priced Before Start](https://orbid.dev/blog/cross-border-legal-work-priced-before-it-starts-matter-pack) | Eliminate hourly fee drift. How an Orbid Matter Pack scopes contracts, confirms fixed fees, and engages licensed local counsel before work starts. |
-| 26 | [China SaaS Europe GDPR DPA and SCCs Guide](https://orbid.dev/blog/china-saas-europe-gdpr-dpa-sccs-remote-ops) | GDPR data compliance guide for SaaS teams expanding to Europe, detailing German DPA rules, EU SCCs, and remote operations boundaries. |
-| 27 | [German Cross-Border Contracts: BGB 307 and HGB 89b](https://orbid.dev/blog/china-germany-distribution-bgb-307-hgb-89b-matter-pack) | Review German distribution deals under BGB 307 and HGB 89b with fixed-fee Matter Packs and licensed local counsel before signing. |
-| 28 | [Cross-Border Contract Review: Fixed-Fee Guide](https://orbid.dev/blog/cross-border-contract-management-matter-pack-guide) | Scope cross-border contracts into a fixed-fee Matter Pack before billing, with AI-assisted gap checks and review by licensed local counsel. |
-| 29 | [Southeast Asia OEM NNN and Tooling Guide](https://orbid.dev/blog/se-asia-oem-nnn-tooling-matter-pack-guide) | Review Southeast Asia OEM NNN agreements and tooling ownership with licensed local counsel under transparent fixed-fee Matter Packs. |
-| 30 | [Thailand Distribution: FBA and BOI Guide](https://orbid.dev/blog/china-thailand-distribution-boi-fba-matter-pack) | Review Thai distribution agreements, foreign business licenses, and BOI terms with licensed counsel through fixed fee Matter Packs. |
-
----
-
-## 4. Machine-Readable & AI Agent Endpoints
-
-- **LLMs.txt Standard:** [https://orbid.dev/llms.txt](https://orbid.dev/llms.txt)
-- **Full Corpus Index:** [https://orbid.dev/llms-full.txt](https://orbid.dev/llms-full.txt)
-- **RSS Feeds (5 Locales):** [EN](https://orbid.dev/blog/rss.xml) · [ZH](https://orbid.dev/zh/blog/rss.xml) · [ZH-HK](https://orbid.dev/zh-HK/blog/rss.xml) · [DE](https://orbid.dev/de/blog/rss.xml) · [FR](https://orbid.dev/fr/blog/rss.xml)
-- **Contract Categories:** [https://orbid.dev/contracts](https://orbid.dev/contracts)
+If you cite this dataset, checklists, or MCP server in research, documentation, or software, use [`CITATION.cff`](./CITATION.cff) or [`.zenodo.json`](./.zenodo.json) and link to [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) and [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks).
 
 ## License
 
-Checklists and reference matrices in this repository are released under [CC-BY-4.0](LICENSE) with attribution to [Orbid](https://orbid.dev).
+MIT License. See [LICENSE](./LICENSE).

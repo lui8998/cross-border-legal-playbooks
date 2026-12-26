@@ -1,0 +1,54 @@
+{
+  "title": "Cross-Border Legal Ops Kit: 20 Bilingual Contract Templates, 20 Statutory Checklists, 2026 Benchmark, and Zero-Dependency MCP Server",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-26",
+  "version": "1.0.0",
+  "description": "Open-source commercial contract starter templates (English and Simplified Chinese), 20 primary-source statutory red-line checklists across 8 jurisdictions (Singapore, Germany, Thailand, Vietnam, Malaysia, Indonesia, Philippines, and United States), the 2026 Cross-Border Legal and Statutory Benchmark (JSON and Markdown), and the zero-dependency @orbidlegal/cross-border-legal-mcp server. Maintained by Orbid Legal (operated by Galaxias Inc., a Delaware corporation in the United States). Scope note: Galaxias Inc. is not a law firm and does not give legal advice. Independent licensed local counsel review and finalize agreements before signature.",
+  "creators": [
+    {
+      "name": "Orbid Legal (Galaxias Inc.)",
+      "affiliation": "Galaxias Inc., United States"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "cross-border legal",
+    "contract templates",
+    "statutory checklists",
+    "legal benchmark",
+    "model context protocol",
+    "mcp server",
+    "GDPR",
+    "PDPA",
+    "Incoterms 2020",
+    "international arbitration",
+    "SIAC",
+    "HKIAC",
+    "ICC",
+    "DIS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://orbidlegal.com/benchmark",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orbidlegal.com/benchmark/data.json",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lui8998/cross-border-legal-playbooks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orbidlegal.com/fixed-fee-cross-border-contract-review",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Orbid Legal (operated by Galaxias Inc., a Delaware corporation in the United States) is a cross-border contract scoping and legal-ops service, not a law firm. Contact: founders@orbidlegal.com."
+}

@@ -1,0 +1,54 @@
+{
+  "name": "@orbidlegal/cross-border-legal-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, CLI, and Agent Skill for Orbid Legal's 20 bilingual cross-border contract templates, 20 primary-source statutory checklists, and 2026 8-country legal benchmark.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://orbidlegal.com/benchmark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lui8998/cross-border-legal-playbooks.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "legal-tech",
+    "cross-border",
+    "contract-templates",
+    "nda",
+    "nnn",
+    "compliance",
+    "gdpr",
+    "pdpa",
+    "incoterms",
+    "arbitration",
+    "orbid-legal"
+  ],
+  "bin": {
+    "cross-border-legal-mcp": "./server.mjs",
+    "orbid-legal-mcp": "./server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "data/catalog.json",
+    "SKILL.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./server.mjs"
+  },
+  "author": {
+    "name": "Orbid Legal (Galaxias Inc.)",
+    "email": "founders@orbidlegal.com",
+    "url": "https://orbidlegal.com/"
+  },
+  "bugs": {
+    "url": "https://github.com/lui8998/cross-border-legal-playbooks/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

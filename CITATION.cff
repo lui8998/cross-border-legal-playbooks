@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these contract templates, statutory checklists, the 2026 Cross-Border Legal Benchmark, or the MCP server, please cite Orbid Legal (Galaxias Inc.)."
+title: "Cross-Border Legal Ops Kit: Templates, Statutory Checklists, 2026 Benchmark, and MCP Server"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/lui8998/cross-border-legal-playbooks"
+url: "https://orbidlegal.com/benchmark"
+authors:
+  - name: "Orbid Legal (Galaxias Inc.)"
+    website: "https://orbidlegal.com/"
+    email: "founders@orbidlegal.com"
+keywords:
+  - "cross-border legal"
+  - "contract templates"
+  - "statutory checklists"
+  - "mcp"
+  - "model-context-protocol"
+  - "gdpr"
+  - "pdpa"
+  - "incoterms"
+  - "international arbitration"
+  - "legal benchmark"
+references:
+  - type: dataset
+    title: "2026 Cross-Border Legal and Statutory Benchmark (JSON)"
+    url: "https://orbidlegal.com/benchmark/data.json"
+  - type: dataset
+    title: "2026 Cross-Border Legal and Statutory Benchmark (Markdown)"
+    url: "https://orbidlegal.com/benchmark/index.md"
+  - type: software
+    title: "@orbidlegal/cross-border-legal-mcp"
+    url: "https://github.com/lui8998/cross-border-legal-playbooks"
