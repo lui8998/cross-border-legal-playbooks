@@ -1,0 +1,22 @@
+{
+  "": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.orbidlegal/cross-border-legal-mcp",
+  "title": "Orbid Cross-Border Legal Playbooks MCP",
+  "description": "Zero-dependency MCP server for 20 bilingual B2B contract templates, 20 primary-source statutory checklists across 8 jurisdictions, and the 2026 Cross-Border Legal Benchmark.",
+  "version": "1.0.0",
+  "websiteUrl": "https://orbidlegal.com/fixed-fee-cross-border-contract-review",
+  "repository": {
+    "url": "https://github.com/orbidlegal/cross-border-legal-playbooks",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@orbidlegal/cross-border-legal-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

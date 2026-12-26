@@ -4,7 +4,7 @@ title: "Cross-Border Legal Ops Kit: Templates, Statutory Checklists, 2026 Benchm
 version: 1.0.0
 date-released: 2026-12-26
 license: MIT
-repository-code: "https://github.com/lui8998/cross-border-legal-playbooks"
+repository-code: "https://github.com/orbidlegal/cross-border-legal-playbooks"
 url: "https://orbidlegal.com/benchmark"
 authors:
   - name: "Orbid Legal (Galaxias Inc.)"
@@ -30,4 +30,4 @@ references:
     url: "https://orbidlegal.com/benchmark/index.md"
   - type: software
     title: "@orbidlegal/cross-border-legal-mcp"
-    url: "https://github.com/lui8998/cross-border-legal-playbooks"
+    url: "https://github.com/orbidlegal/cross-border-legal-playbooks"

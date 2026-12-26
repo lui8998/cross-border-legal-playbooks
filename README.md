@@ -2,7 +2,7 @@
 
 Free, open-source starter contract templates (English and Simplified Chinese, customizable as **Word `.docx`**, **PDF**, and **Markdown**), statutory red-line checklists across 8 jurisdictions, the **2026 Cross-Border Legal Benchmark**, a zero-dependency **MCP Server / CLI** (`@orbidlegal/cross-border-legal-mcp`), and **Agent Skill (`SKILL.md`)** maintained by [Orbid Legal](https://orbidlegal.com/).
 
-Official repository: [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks)
+Official repository: [https://github.com/orbidlegal/cross-border-legal-playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks)
 
 Built for founders, finance leads, commercial teams, developers, and cross-border operations teams expanding across **Singapore, Germany, Thailand, Vietnam, Malaysia, Indonesia, the Philippines, and the United States**.
 
@@ -140,7 +140,7 @@ Every calculator below runs locally in the browser with no login wall and suppor
 
 ## Citation
 
-If you cite this dataset, checklists, or MCP server in research, documentation, or software, use [`CITATION.cff`](./CITATION.cff) or [`.zenodo.json`](./.zenodo.json) and link to [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) and [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks).
+If you cite this dataset, checklists, or MCP server in research, documentation, or software, use [`CITATION.cff`](./CITATION.cff) or [`.zenodo.json`](./.zenodo.json) and link to [https://orbidlegal.com/benchmark](https://orbidlegal.com/benchmark) and [https://github.com/orbidlegal/cross-border-legal-playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks).
 
 ## License
 

@@ -2,7 +2,7 @@
 
 Zero-dependency Model Context Protocol (MCP) server, CLI, and `SKILL.md` for [Orbid Legal](https://orbidlegal.com/) cross-border B2B contract templates, primary-source statutory checklists, and the **2026 Cross-Border Legal Benchmark**.
 
-Repository: [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks)
+Repository: [https://github.com/orbidlegal/cross-border-legal-playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks)
 
 > **Scope Notice:** Orbid Legal is operated by Galaxias Inc., a Delaware corporation in the United States. Orbid Legal is not a law firm and does not give legal advice. It coordinates AI-assisted commercial intake, bilingual translation, and pre-screening paired with independent licensed local counsel sign-off in a confirmed 48 to 72-hour review window after KYC, conflict clearance, counsel acceptance, and direct engagement. Initial scoping is free; the client pays 100% of counsel's fixed legal fee directly to counsel; Orbid's intake/platform fee is billed separately with zero fee splitting and zero AI model training.
 

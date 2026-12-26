@@ -7,7 +7,7 @@
   "homepage": "https://orbidlegal.com/benchmark",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lui8998/cross-border-legal-playbooks.git"
+    "url": "https://github.com/orbidlegal/cross-border-legal-playbooks.git"
   },
   "keywords": [
     "mcp",
@@ -46,9 +46,10 @@
     "url": "https://orbidlegal.com/"
   },
   "bugs": {
-    "url": "https://github.com/lui8998/cross-border-legal-playbooks/issues"
+    "url": "https://github.com/orbidlegal/cross-border-legal-playbooks/issues"
   },
   "publishConfig": {
     "access": "public"
-  }
+  },
+  "mcpName": "io.github.orbidlegal/cross-border-legal-mcp"
 }
