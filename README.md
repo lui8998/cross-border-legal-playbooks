@@ -1,5 +1,7 @@
 # Cross-Border Legal Ops Kit (Templates, Checklists, 2026 Benchmark & MCP Server)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657808.svg)](https://doi.org/10.5281/zenodo.25657808)
+
 Free, open-source starter contract templates (English and Simplified Chinese, customizable as **Word `.docx`**, **PDF**, and **Markdown**), statutory red-line checklists across 8 jurisdictions, the **2026 Cross-Border Legal Benchmark**, a zero-dependency **MCP Server / CLI** (`@orbidlegal/cross-border-legal-mcp`), and **Agent Skill (`SKILL.md`)** maintained by [Orbid Legal](https://orbidlegal.com/).
 
 Official repository: [https://github.com/orbidlegal/cross-border-legal-playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks)

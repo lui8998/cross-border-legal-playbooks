@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use these contract templates, statutory checklists, the 2026 Cross-Border Legal Benchmark, or the MCP server, please cite Orbid Legal (Galaxias Inc.)."
 title: "Cross-Border Legal Ops Kit: Templates, Statutory Checklists, 2026 Benchmark, and MCP Server"
 version: 1.0.0
+doi: "10.5281/zenodo.25657808"
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/orbidlegal/cross-border-legal-playbooks"
