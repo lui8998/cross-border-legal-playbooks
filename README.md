@@ -1,6 +1,6 @@
 # Cross-Border Legal Ops Kit (Templates, Checklists, 2026 Benchmark & MCP Server)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657808.svg)](https://doi.org/10.5281/zenodo.25657808)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25657808.svg)](https://doi.org/10.5281/zenodo.25657808) [![Glama MCP Server](https://glama.ai/mcp/servers/orbidlegal/cross-border-legal-playbooks/badges/score.svg)](https://glama.ai/mcp/servers/orbidlegal/cross-border-legal-playbooks)
 
 Free, open-source starter contract templates (English and Simplified Chinese, customizable as **Word `.docx`**, **PDF**, and **Markdown**), statutory red-line checklists across 8 jurisdictions, the **2026 Cross-Border Legal Benchmark**, a zero-dependency **MCP Server / CLI** (`@orbidlegal/cross-border-legal-mcp`), and **Agent Skill (`SKILL.md`)** maintained by [Orbid Legal](https://orbidlegal.com/).
 
