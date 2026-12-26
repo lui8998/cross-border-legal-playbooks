@@ -1,5 +1,7 @@
 # @orbidlegal/cross-border-legal-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lui8998-cross-border-legal-playbooks-0487d9b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lui8998-cross-border-legal-playbooks-0487d9b4)
+
 Zero-dependency Model Context Protocol (MCP) server, CLI, and `SKILL.md` for [Orbid Legal](https://orbidlegal.com/) cross-border B2B contract templates, primary-source statutory checklists, and the **2026 Cross-Border Legal Benchmark**.
 
 Repository: [https://github.com/lui8998/cross-border-legal-playbooks](https://github.com/lui8998/cross-border-legal-playbooks)
